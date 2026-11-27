@@ -41,7 +41,7 @@ final MultiInstanceConfig multiInstanceConfig = MultiInstanceConfig(
 const String _keywordDetectionLicense = String.fromEnvironment(
   'WAKE_WORD_LICENSE',
   defaultValue:
-      'MTc4Mjg1MzIwMDAwMA==-QYH+tF+Y9UvHypFSSYJNi/RwYHcabxWtw/Ir3Y5CoI8=',
+      'DV2.eyJ2IjoyLCJraWQiOiJrMSIsImlkIjoiNDBmNjIxOTkzMWU3IiwiY3VzdCI6IkRhVm9pY2UgZGVtbyBhcHAgRmx1dHRlcl9XYWtlV29yZERldGVjdGlvbi9leGFtcGxlIChleGFjdCBhcHAgaWRzIG9ubHkpIiwiaWF0IjoxNzk1NzExMDc2MDIxLCJleHAiOjE4MzAyOTc2MDAwMDAsInByb2QiOlsiKiJdLCJwbGF0IjpbImFuZHJvaWQiLCJpb3MiXSwiYXBwcyI6eyJhbmRyb2lkIjpbImlvLmRhdm9pY2UuZmx1dHRlci53YWtld29yZC5leGFtcGxlIl0sImlvcyI6WyJpby5kYXZvaWNlLmZsdXR0ZXIud2FrZXdvcmQuZXhhbXBsZSJdfSwibW9kZWxzIjpbInR0cy8qIiwid3cvKiJdfQ._e4rhx1dk29Q-rIMSm6IA_WG-e2FOXwVX--5FcFrB9k7KVJXk8mg8qeqiyBuDrcMvpTv5GtsEtaIJq4ncclk5Q',
 );
 
 String message = _listeningMessage();

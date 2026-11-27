@@ -207,6 +207,7 @@ For any questions, requirements, or more support for Flutter, please contact us 
 Our customers have benchmarked our technology against leading solutions, including Picovoice Porcupine, Snowboy, Pocketsphinx, Sensory, and others. 
 In several tests, our performance was comparable to Picovoice Porcupine, occasionally surpassing it, however both technologies consistently outperformed all others in specific benchmarks. 
 For detailed references or specific benchmark results, please contact us at ofer@davoice.io.
+Published results: [wake word benchmark, two independent customer studies](https://davoice.io/wake-word-benchmark).
 
 ## Activating Microphone while the app operates in the background or during shutdown/closure.
 This example in the Git repository enables Android functionality in both the foreground and background, and iOS functionality in the foreground. However, we have developed an advanced SDK that allows the microphone to be activated from a complete shutdown state on Android and from the background state on iOS. If you require this capability for your app, please reach out to us at ofer@davoice.io.
@@ -247,6 +248,17 @@ DaVoice.io Voice commands / Wake words / Voice to Intent / keyword detection npm
 "customized lightweight Voice Commands Recognition",
 "rn wake word"
 
+## Learn more on davoice.io
+
+- [Flutter wake word detection guide](https://davoice.io/integration-guides-wake-word/flutter)
+- [Flutter voice AI agent tutorial (on-device LLM)](https://davoice.io/voice-agent-guide/flutter)
+- [What is a wake word? DaVoice on-device wake word detection](https://davoice.io/wake-word)
+- [Wake word benchmark](https://davoice.io/wake-word-benchmark): two independent customer studies, DaVoice vs. commercial engines and openWakeWord
+- [Custom wake words without collecting training data](https://davoice.io/wake-word-training-data)
+- [On-device voice-to-voice AI agent SDK](https://davoice.io/voice-agent-sdk): wake word, speech to text, a local LLM with tool calling and text to speech, with no per-token API fees
+- [Free online text to speech](https://davoice.io/free-text-to-speech): free and unlimited, with no sign-up, no login and no subscription. Natural AI voices in 11 languages, voice cloning, MP3 and WAV download, generated in your browser
+- [Pricing](https://davoice.io/pricing): free license for proof-of-concept, academic and non-commercial projects
+
 ## Links
 
 - **Wake word pub package:** https://pub.dev/packages/flutter_wake_word
@@ -257,9 +269,9 @@ Here are wakeword detection GitHub links per platform:
 - **Web / JS / Angular / React:** https://github.com/frymanofer/Web_WakeWordDetection/tree/main
 - **For React Native:** [ReactNative_WakeWordDetection](https://github.com/frymanofer/ReactNative_WakeWordDetection)
 - **For Flutter:** [https://github.com/frymanofer/Flutter_WakeWordDetection]
-- **For Android:** [KeywordsDetectionAndroidLibrary](https://github.com/frymanofer/KeywordsDetectionAndroidLibrary)
+- **For Android:** [Android_Native_Wake_Word](https://github.com/frymanofer/Android_Native_Wake_Word)
 - **For iOS framework:** 
   - With React Native bridge: [KeyWordDetectionIOSFramework](https://github.com/frymanofer/KeyWordDetectionIOSFramework)
-  - Sole Framework: [KeyWordDetection](https://github.com/frymanofer/KeyWordDetection)
+  - Sole Framework: [KeyWordDetection](https://github.com/frymanofer/IOSNativeSwiftWakeWordDetection)
  
   
